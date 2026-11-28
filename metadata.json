@@ -1,0 +1,6 @@
+{
+  "name": "Gieo Quẻ Kinh Dịch",
+  "description": "Ứng dụng gieo quẻ dịch theo thời gian thực (Mai Hoa Dịch Số) với giao diện đen, trắng, vàng đồng sang trọng và danh sách 12 khung giờ phong thủy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
